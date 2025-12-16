@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+pydantic
+numpy
+pandas
+statsmodels
+plotly
+streamlit
+websocket-client
